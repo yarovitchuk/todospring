@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: todoweb14
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/todo
+    username: todo
+    password: todo
